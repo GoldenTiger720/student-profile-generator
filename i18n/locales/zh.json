@@ -1,0 +1,194 @@
+{
+  "common": {
+    "appName": "RemoteStart",
+    "tagline": "您通往远程和混合机会的门户",
+    "login": "登录",
+    "signup": "注册",
+    "logout": "退出",
+    "email": "电子邮件",
+    "password": "密码",
+    "name": "姓名",
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "保存",
+    "edit": "编辑",
+    "delete": "删除",
+    "search": "搜索",
+    "filter": "筛选",
+    "apply": "应用",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功"
+  },
+  "nav": {
+    "home": "首页",
+    "jobs": "职位",
+    "profile": "个人资料",
+    "applications": "申请",
+    "about": "关于"
+  },
+  "home": {
+    "hero": {
+      "title": "找到您完美的远程工作",
+      "subtitle": "与为荷兰学生和初学者设计的100%远程和混合机会联系",
+      "cta": "开始",
+      "ctaSecondary": "浏览职位"
+    },
+    "features": {
+      "title": "为什么选择 RemoteStart?",
+      "aiPowered": {
+        "title": "AI智能匹配",
+        "description": "我们的智能系统会自动将您的个人资料与最佳机会匹配"
+      },
+      "fastFeedback": {
+        "title": "快速反馈",
+        "description": "在24-48小时内获得关于您申请的明确反馈"
+      },
+      "transparent": {
+        "title": "透明流程",
+        "description": "没有不必要的中间人。准确了解您的状态"
+      },
+      "easyApplication": {
+        "title": "轻松申请",
+        "description": "上传一次简历,仅需动机信即可申请"
+      }
+    },
+    "howItWorks": {
+      "title": "如何运作",
+      "step1": {
+        "title": "创建您的个人资料",
+        "description": "注册并上传您的简历。我们的AI会自动填写您的个人资料"
+      },
+      "step2": {
+        "title": "浏览并申请",
+        "description": "找到与您技能匹配的工作,并附上简短的动机信申请"
+      },
+      "step3": {
+        "title": "获得反馈",
+        "description": "在24-48小时内收到透明的反馈"
+      }
+    }
+  },
+  "auth": {
+    "loginTitle": "欢迎回来",
+    "loginSubtitle": "登录您的账户以继续",
+    "signupTitle": "开始您的旅程",
+    "signupSubtitle": "创建账户,让AI帮助建立您的个人资料",
+    "confirmPassword": "确认密码",
+    "uploadCV": "上传您的简历",
+    "uploadCVDescription": "我们的AI将自动提取您的信息",
+    "dragDropCV": "将您的简历拖放到此处,或点击浏览",
+    "acceptedFormats": "接受的格式: PDF, DOC, DOCX (最大5MB)",
+    "alreadyHaveAccount": "已有账户?",
+    "dontHaveAccount": "还没有账户?",
+    "forgotPassword": "忘记密码?",
+    "or": "或",
+    "continueWithGoogle": "使用Google继续",
+    "continueWithLinkedIn": "使用LinkedIn继续",
+    "agreeToTerms": "注册即表示您同意我们的服务条款和隐私政策",
+    "processingCV": "正在处理您的简历...",
+    "cvProcessed": "简历处理成功!请查看您的个人资料。"
+  },
+  "profile": {
+    "title": "您的个人资料",
+    "personalInfo": "个人信息",
+    "firstName": "名字",
+    "lastName": "姓氏",
+    "phone": "电话",
+    "location": "位置",
+    "bio": "简介",
+    "education": "教育",
+    "addEducation": "添加教育",
+    "degree": "学位",
+    "institution": "机构",
+    "fieldOfStudy": "学习领域",
+    "startDate": "开始日期",
+    "endDate": "结束日期",
+    "current": "当前",
+    "experience": "工作经验",
+    "addExperience": "添加经验",
+    "position": "职位",
+    "company": "公司",
+    "description": "描述",
+    "skills": "技能",
+    "addSkill": "添加技能",
+    "languages": "语言",
+    "addLanguage": "添加语言",
+    "language": "语言",
+    "proficiency": "熟练程度",
+    "native": "母语",
+    "fluent": "流利",
+    "intermediate": "中级",
+    "basic": "基础",
+    "profileCompleteness": "个人资料完整度",
+    "completeYourProfile": "完善您的个人资料以增加机会"
+  },
+  "jobs": {
+    "title": "远程和混合职位",
+    "subtitle": "发现适合学生和初学者的完美机会",
+    "searchPlaceholder": "按标题、公司或关键词搜索职位...",
+    "filterByType": "职位类型",
+    "filterByLocation": "位置",
+    "filterByExperience": "经验水平",
+    "remote": "远程",
+    "hybrid": "混合",
+    "fullTime": "全职",
+    "partTime": "兼职",
+    "internship": "实习",
+    "entryLevel": "入门级",
+    "junior": "初级",
+    "noJobsFound": "未找到符合您条件的职位",
+    "jobsFound": "找到职位",
+    "postedOn": "发布于",
+    "applyNow": "立即申请",
+    "jobDetails": "职位详情",
+    "requirements": "要求",
+    "responsibilities": "职责",
+    "benefits": "福利",
+    "aboutCompany": "关于公司",
+    "companySize": "公司规模",
+    "industry": "行业",
+    "applicationDeadline": "申请截止日期"
+  },
+  "applications": {
+    "title": "我的申请",
+    "subtitle": "跟踪您的职位申请和反馈",
+    "noApplications": "您还没有申请任何职位",
+    "browseJobs": "浏览职位",
+    "appliedOn": "申请于",
+    "status": "状态",
+    "pending": "待审核",
+    "reviewing": "审核中",
+    "matched": "匹配",
+    "notMatched": "不匹配",
+    "interview": "面试已安排",
+    "rejected": "未选中",
+    "viewDetails": "查看详情",
+    "matchScore": "匹配分数",
+    "feedback": "反馈",
+    "applicationForm": {
+      "title": "申请职位",
+      "motivation": "动机信",
+      "motivationPlaceholder": "告诉我们您为什么对这个职位感兴趣,以及是什么让您成为最佳人选...",
+      "motivationDescription": "写一封简短的动机信(200-500字)",
+      "additionalInfo": "附加信息",
+      "availability": "可用性",
+      "availabilityPlaceholder": "您什么时候可以开始?",
+      "submitApplication": "提交申请",
+      "submitting": "提交中...",
+      "applicationSubmitted": "申请提交成功!",
+      "aiAnalysis": "我们的AI正在分析您的申请...",
+      "expectedFeedback": "您将在24-48小时内收到反馈"
+    }
+  },
+  "feedback": {
+    "aiAssessment": "AI评估",
+    "strengths": "优势",
+    "areasForImprovement": "改进领域",
+    "recommendations": "建议",
+    "nextSteps": "下一步",
+    "contactedByEmployer": "雇主将直接与您联系",
+    "keepImproving": "继续改进您的个人资料并申请更多职位",
+    "thankYou": "感谢您的申请"
+  }
+}

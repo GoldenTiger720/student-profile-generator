@@ -1,0 +1,194 @@
+{
+  "common": {
+    "appName": "RemoteStart",
+    "tagline": "Seu Portal para Oportunidades Remotas e Híbridas",
+    "login": "Entrar",
+    "signup": "Cadastrar",
+    "logout": "Sair",
+    "email": "E-mail",
+    "password": "Senha",
+    "name": "Nome",
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "search": "Pesquisar",
+    "filter": "Filtrar",
+    "apply": "Aplicar",
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso"
+  },
+  "nav": {
+    "home": "Início",
+    "jobs": "Vagas",
+    "profile": "Perfil",
+    "applications": "Candidaturas",
+    "about": "Sobre"
+  },
+  "home": {
+    "hero": {
+      "title": "Encontre Seu Emprego Remoto Perfeito",
+      "subtitle": "Conecte-se com oportunidades 100% remotas e híbridas projetadas para estudantes e iniciantes na Holanda",
+      "cta": "Começar",
+      "ctaSecondary": "Ver Vagas"
+    },
+    "features": {
+      "title": "Por Que Escolher RemoteStart?",
+      "aiPowered": {
+        "title": "Correspondência com IA",
+        "description": "Nosso sistema inteligente combina automaticamente seu perfil com as melhores oportunidades"
+      },
+      "fastFeedback": {
+        "title": "Feedback Rápido",
+        "description": "Receba feedback claro em 24-48 horas sobre suas candidaturas"
+      },
+      "transparent": {
+        "title": "Processo Transparente",
+        "description": "Sem intermediários desnecessários. Saiba exatamente onde você está"
+      },
+      "easyApplication": {
+        "title": "Candidatura Fácil",
+        "description": "Envie seu CV uma vez, candidate-se apenas com uma carta de motivação"
+      }
+    },
+    "howItWorks": {
+      "title": "Como Funciona",
+      "step1": {
+        "title": "Crie Seu Perfil",
+        "description": "Cadastre-se e envie seu CV. Nossa IA preenche automaticamente seu perfil"
+      },
+      "step2": {
+        "title": "Navegue e Candidate-se",
+        "description": "Encontre vagas que correspondam às suas habilidades e candidate-se com uma breve motivação"
+      },
+      "step3": {
+        "title": "Receba Feedback",
+        "description": "Receba feedback transparente em 24-48 horas"
+      }
+    }
+  },
+  "auth": {
+    "loginTitle": "Bem-vindo de Volta",
+    "loginSubtitle": "Entre na sua conta para continuar",
+    "signupTitle": "Comece Sua Jornada",
+    "signupSubtitle": "Crie uma conta e deixe a IA ajudar a construir seu perfil",
+    "confirmPassword": "Confirmar Senha",
+    "uploadCV": "Enviar Seu CV",
+    "uploadCVDescription": "Nossa IA extrairá automaticamente suas informações",
+    "dragDropCV": "Arraste e solte seu CV aqui, ou clique para procurar",
+    "acceptedFormats": "Formatos aceitos: PDF, DOC, DOCX (máx 5MB)",
+    "alreadyHaveAccount": "Já tem uma conta?",
+    "dontHaveAccount": "Não tem uma conta?",
+    "forgotPassword": "Esqueceu a senha?",
+    "or": "ou",
+    "continueWithGoogle": "Continuar com Google",
+    "continueWithLinkedIn": "Continuar com LinkedIn",
+    "agreeToTerms": "Ao se cadastrar, você concorda com nossos Termos de Serviço e Política de Privacidade",
+    "processingCV": "Processando seu CV...",
+    "cvProcessed": "CV processado com sucesso! Por favor, revise seu perfil."
+  },
+  "profile": {
+    "title": "Seu Perfil",
+    "personalInfo": "Informações Pessoais",
+    "firstName": "Nome",
+    "lastName": "Sobrenome",
+    "phone": "Telefone",
+    "location": "Localização",
+    "bio": "Bio",
+    "education": "Educação",
+    "addEducation": "Adicionar Educação",
+    "degree": "Grau",
+    "institution": "Instituição",
+    "fieldOfStudy": "Área de Estudo",
+    "startDate": "Data de Início",
+    "endDate": "Data de Término",
+    "current": "Atual",
+    "experience": "Experiência Profissional",
+    "addExperience": "Adicionar Experiência",
+    "position": "Cargo",
+    "company": "Empresa",
+    "description": "Descrição",
+    "skills": "Habilidades",
+    "addSkill": "Adicionar Habilidade",
+    "languages": "Idiomas",
+    "addLanguage": "Adicionar Idioma",
+    "language": "Idioma",
+    "proficiency": "Proficiência",
+    "native": "Nativo",
+    "fluent": "Fluente",
+    "intermediate": "Intermediário",
+    "basic": "Básico",
+    "profileCompleteness": "Completude do Perfil",
+    "completeYourProfile": "Complete seu perfil para aumentar suas chances"
+  },
+  "jobs": {
+    "title": "Vagas Remotas e Híbridas",
+    "subtitle": "Descubra oportunidades perfeitas para estudantes e iniciantes",
+    "searchPlaceholder": "Pesquisar vagas por título, empresa ou palavras-chave...",
+    "filterByType": "Tipo de Vaga",
+    "filterByLocation": "Localização",
+    "filterByExperience": "Nível de Experiência",
+    "remote": "Remoto",
+    "hybrid": "Híbrido",
+    "fullTime": "Tempo Integral",
+    "partTime": "Meio Período",
+    "internship": "Estágio",
+    "entryLevel": "Nível Inicial",
+    "junior": "Júnior",
+    "noJobsFound": "Nenhuma vaga encontrada com seus critérios",
+    "jobsFound": "vagas encontradas",
+    "postedOn": "Publicado em",
+    "applyNow": "Candidatar-se Agora",
+    "jobDetails": "Detalhes da Vaga",
+    "requirements": "Requisitos",
+    "responsibilities": "Responsabilidades",
+    "benefits": "Benefícios",
+    "aboutCompany": "Sobre a Empresa",
+    "companySize": "Tamanho da Empresa",
+    "industry": "Indústria",
+    "applicationDeadline": "Prazo de Candidatura"
+  },
+  "applications": {
+    "title": "Minhas Candidaturas",
+    "subtitle": "Acompanhe suas candidaturas e feedback",
+    "noApplications": "Você ainda não se candidatou a nenhuma vaga",
+    "browseJobs": "Ver Vagas",
+    "appliedOn": "Candidatou-se em",
+    "status": "Status",
+    "pending": "Revisão Pendente",
+    "reviewing": "Em Revisão",
+    "matched": "Correspondido",
+    "notMatched": "Não Correspondido",
+    "interview": "Entrevista Agendada",
+    "rejected": "Não Selecionado",
+    "viewDetails": "Ver Detalhes",
+    "matchScore": "Pontuação de Correspondência",
+    "feedback": "Feedback",
+    "applicationForm": {
+      "title": "Candidatar-se para o Cargo",
+      "motivation": "Carta de Motivação",
+      "motivationPlaceholder": "Conte-nos por que você está interessado nesta posição e o que faz de você um ótimo candidato...",
+      "motivationDescription": "Escreva uma breve motivação (200-500 palavras)",
+      "additionalInfo": "Informações Adicionais",
+      "availability": "Disponibilidade",
+      "availabilityPlaceholder": "Quando você pode começar?",
+      "submitApplication": "Enviar Candidatura",
+      "submitting": "Enviando...",
+      "applicationSubmitted": "Candidatura enviada com sucesso!",
+      "aiAnalysis": "Nossa IA está analisando sua candidatura...",
+      "expectedFeedback": "Você receberá feedback em 24-48 horas"
+    }
+  },
+  "feedback": {
+    "aiAssessment": "Avaliação da IA",
+    "strengths": "Pontos Fortes",
+    "areasForImprovement": "Áreas para Melhoria",
+    "recommendations": "Recomendações",
+    "nextSteps": "Próximos Passos",
+    "contactedByEmployer": "O empregador entrará em contato diretamente com você",
+    "keepImproving": "Continue melhorando seu perfil e candidate-se a mais vagas",
+    "thankYou": "Obrigado pela sua candidatura"
+  }
+}

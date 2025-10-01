@@ -1,0 +1,194 @@
+{
+  "common": {
+    "appName": "RemoteStart",
+    "tagline": "Your Gateway to Remote & Hybrid Opportunities",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "apply": "Apply",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "nav": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "profile": "Profile",
+    "applications": "Applications",
+    "about": "About"
+  },
+  "home": {
+    "hero": {
+      "title": "Find Your Perfect Remote Job",
+      "subtitle": "Connect with 100% remote and hybrid opportunities designed for students and starters in the Netherlands",
+      "cta": "Get Started",
+      "ctaSecondary": "Browse Jobs"
+    },
+    "features": {
+      "title": "Why Choose RemoteStart?",
+      "aiPowered": {
+        "title": "AI-Powered Matching",
+        "description": "Our intelligent system automatically matches your profile with the best opportunities"
+      },
+      "fastFeedback": {
+        "title": "Fast Feedback",
+        "description": "Get clear feedback within 24-48 hours on your applications"
+      },
+      "transparent": {
+        "title": "Transparent Process",
+        "description": "No unnecessary intermediaries. Know exactly where you stand"
+      },
+      "easyApplication": {
+        "title": "Easy Application",
+        "description": "Upload your CV once, apply with just a motivation letter"
+      }
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "step1": {
+        "title": "Create Your Profile",
+        "description": "Sign up and upload your CV. Our AI automatically fills in your profile"
+      },
+      "step2": {
+        "title": "Browse & Apply",
+        "description": "Find jobs that match your skills and apply with a short motivation"
+      },
+      "step3": {
+        "title": "Get Feedback",
+        "description": "Receive transparent feedback within 24-48 hours"
+      }
+    }
+  },
+  "auth": {
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Sign in to your account to continue",
+    "signupTitle": "Start Your Journey",
+    "signupSubtitle": "Create an account and let AI help build your profile",
+    "confirmPassword": "Confirm Password",
+    "uploadCV": "Upload Your CV",
+    "uploadCVDescription": "Our AI will automatically extract your information",
+    "dragDropCV": "Drag and drop your CV here, or click to browse",
+    "acceptedFormats": "Accepted formats: PDF, DOC, DOCX (max 5MB)",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "forgotPassword": "Forgot password?",
+    "or": "or",
+    "continueWithGoogle": "Continue with Google",
+    "continueWithLinkedIn": "Continue with LinkedIn",
+    "agreeToTerms": "By signing up, you agree to our Terms of Service and Privacy Policy",
+    "processingCV": "Processing your CV...",
+    "cvProcessed": "CV processed successfully! Please review your profile."
+  },
+  "profile": {
+    "title": "Your Profile",
+    "personalInfo": "Personal Information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone",
+    "location": "Location",
+    "bio": "Bio",
+    "education": "Education",
+    "addEducation": "Add Education",
+    "degree": "Degree",
+    "institution": "Institution",
+    "fieldOfStudy": "Field of Study",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "current": "Current",
+    "experience": "Work Experience",
+    "addExperience": "Add Experience",
+    "position": "Position",
+    "company": "Company",
+    "description": "Description",
+    "skills": "Skills",
+    "addSkill": "Add Skill",
+    "languages": "Languages",
+    "addLanguage": "Add Language",
+    "language": "Language",
+    "proficiency": "Proficiency",
+    "native": "Native",
+    "fluent": "Fluent",
+    "intermediate": "Intermediate",
+    "basic": "Basic",
+    "profileCompleteness": "Profile Completeness",
+    "completeYourProfile": "Complete your profile to increase your chances"
+  },
+  "jobs": {
+    "title": "Remote & Hybrid Jobs",
+    "subtitle": "Discover opportunities perfect for students and starters",
+    "searchPlaceholder": "Search jobs by title, company, or keywords...",
+    "filterByType": "Job Type",
+    "filterByLocation": "Location",
+    "filterByExperience": "Experience Level",
+    "remote": "Remote",
+    "hybrid": "Hybrid",
+    "fullTime": "Full-time",
+    "partTime": "Part-time",
+    "internship": "Internship",
+    "entryLevel": "Entry Level",
+    "junior": "Junior",
+    "noJobsFound": "No jobs found matching your criteria",
+    "jobsFound": "jobs found",
+    "postedOn": "Posted on",
+    "applyNow": "Apply Now",
+    "jobDetails": "Job Details",
+    "requirements": "Requirements",
+    "responsibilities": "Responsibilities",
+    "benefits": "Benefits",
+    "aboutCompany": "About the Company",
+    "companySize": "Company Size",
+    "industry": "Industry",
+    "applicationDeadline": "Application Deadline"
+  },
+  "applications": {
+    "title": "My Applications",
+    "subtitle": "Track your job applications and feedback",
+    "noApplications": "You haven't applied to any jobs yet",
+    "browseJobs": "Browse Jobs",
+    "appliedOn": "Applied on",
+    "status": "Status",
+    "pending": "Pending Review",
+    "reviewing": "Under Review",
+    "matched": "Matched",
+    "notMatched": "Not Matched",
+    "interview": "Interview Scheduled",
+    "rejected": "Not Selected",
+    "viewDetails": "View Details",
+    "matchScore": "Match Score",
+    "feedback": "Feedback",
+    "applicationForm": {
+      "title": "Apply for Position",
+      "motivation": "Motivation Letter",
+      "motivationPlaceholder": "Tell us why you're interested in this position and what makes you a great fit...",
+      "motivationDescription": "Write a brief motivation (200-500 words)",
+      "additionalInfo": "Additional Information",
+      "availability": "Availability",
+      "availabilityPlaceholder": "When can you start?",
+      "submitApplication": "Submit Application",
+      "submitting": "Submitting...",
+      "applicationSubmitted": "Application submitted successfully!",
+      "aiAnalysis": "Our AI is analyzing your application...",
+      "expectedFeedback": "You'll receive feedback within 24-48 hours"
+    }
+  },
+  "feedback": {
+    "aiAssessment": "AI Assessment",
+    "strengths": "Strengths",
+    "areasForImprovement": "Areas for Improvement",
+    "recommendations": "Recommendations",
+    "nextSteps": "Next Steps",
+    "contactedByEmployer": "The employer will contact you directly",
+    "keepImproving": "Keep improving your profile and apply for more positions",
+    "thankYou": "Thank you for your application"
+  }
+}
