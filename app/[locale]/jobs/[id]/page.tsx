@@ -33,7 +33,6 @@ import {
   Loader2
 } from 'lucide-react';
 import { mockJobs, mockCompanies, mockSkills, mockLanguages } from '@/lib/data/mockData';
-import { analyzeApplication } from '@/lib/ai/jobMatcher';
 
 export default function JobDetailPage() {
   const t = useTranslations();
@@ -47,7 +46,12 @@ export default function JobDetailPage() {
   const [availability, setAvailability] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
-  const [matchScore, setMatchScore] = useState<number | null>(null);
+  const [matchResult, setMatchResult] = useState<{
+    totalScore: number;
+    embeddingScore: number;
+    skillScore: number;
+    feedback: string;
+  } | null>(null);
 
   const job = mockJobs.find(j => j.id === jobId);
   const company = job ? mockCompanies.find(c => c.id === job.companyId) : null;
@@ -84,32 +88,68 @@ export default function JobDetailPage() {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // AI analyzes the application
-    const result = await analyzeApplication(
-      {
+    try {
+      // Get user CV from localStorage (or mock data)
+      const userDataStr = localStorage.getItem('user');
+      const userData = userDataStr ? JSON.parse(userDataStr) : null;
+
+      // Create candidate CV text from profile
+      const candidateCV = `
+Name: ${userData?.name || 'User'}
+Email: ${userData?.email || 'user@example.com'}
+Skills: ${mockSkills.map(s => s.name).join(', ')}
+Languages: ${mockLanguages.map(l => `${l.language} (${l.proficiency})`).join(', ')}
+      `.trim();
+
+      // Call the AI matching API
+      const response = await fetch('/api/match-job', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          jobDescription: `${job.title}\n\n${job.description}\n\nResponsibilities:\n${job.responsibilities.join('\n')}\n\nRequirements:\n${job.requirements.join('\n')}`,
+          jobRequiredSkills: job.requiredSkills,
+          candidateCV,
+          candidateSkills: mockSkills.map(s => s.name),
+          motivationLetter: motivation,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to analyze application');
+      }
+
+      const result = await response.json();
+      setMatchResult(result);
+      setIsSubmitting(false);
+      setShowSuccess(true);
+
+      // Save application to localStorage
+      const applications = JSON.parse(localStorage.getItem('applications') || '[]');
+      applications.push({
+        id: `app-${Date.now()}`,
         jobId: job.id,
-        userId: 'user-1',
+        jobTitle: job.title,
+        companyName: company?.name || '',
+        appliedDate: new Date().toISOString(),
+        status: result.totalScore >= 70 ? 'matched' : result.totalScore >= 50 ? 'reviewing' : 'not-matched',
+        matchScore: result.totalScore,
         motivation,
         availability,
-        appliedDate: new Date().toISOString()
-      },
-      job,
-      {
-        skills: mockSkills,
-        languages: mockLanguages,
-        experience: [],
-        education: []
-      }
-    );
+        feedback: result.feedback,
+      });
+      localStorage.setItem('applications', JSON.stringify(applications));
 
-    setMatchScore(result.matchScore);
-    setIsSubmitting(false);
-    setShowSuccess(true);
-
-    // Redirect to applications page after 3 seconds
-    setTimeout(() => {
-      router.push(`/${locale}/applications`);
-    }, 3000);
+      // Redirect to applications page after 3 seconds
+      setTimeout(() => {
+        router.push(`/${locale}/applications`);
+      }, 3000);
+    } catch (error) {
+      console.error('Error submitting application:', error);
+      setIsSubmitting(false);
+      alert('Failed to submit application. Please try again.');
+    }
   };
 
   return (
@@ -365,16 +405,40 @@ export default function JobDetailPage() {
             </div>
             <DialogTitle className="text-center">{t('applications.applicationForm.applicationSubmitted')}</DialogTitle>
           </DialogHeader>
-          <div className="text-center space-y-2 text-muted-foreground">
-            {matchScore !== null && (
-              <div className="py-4">
-                <div className="text-4xl font-bold text-primary mb-2">
-                  {matchScore}%
+          <div className="text-center space-y-4">
+            {matchResult && (
+              <>
+                <div className="py-4">
+                  <div className="text-5xl font-bold text-primary mb-2">
+                    {matchResult.totalScore}%
+                  </div>
+                  <div className="text-sm text-muted-foreground">{t('applications.matchScore')}</div>
                 </div>
-                <div className="text-sm">{t('applications.matchScore')}</div>
-              </div>
+
+                <div className="grid grid-cols-2 gap-4 text-sm">
+                  <div className="p-3 bg-blue-50 dark:bg-blue-950 rounded-lg">
+                    <div className="text-2xl font-semibold text-blue-600 dark:text-blue-400">
+                      {matchResult.embeddingScore}%
+                    </div>
+                    <div className="text-xs text-muted-foreground">Profile Similarity</div>
+                  </div>
+                  <div className="p-3 bg-green-50 dark:bg-green-950 rounded-lg">
+                    <div className="text-2xl font-semibold text-green-600 dark:text-green-400">
+                      {matchResult.skillScore}%
+                    </div>
+                    <div className="text-xs text-muted-foreground">Skills Match</div>
+                  </div>
+                </div>
+
+                <div className="p-4 bg-muted rounded-lg text-left">
+                  <div className="font-medium mb-2 flex items-center gap-2">
+                    <Sparkles className="h-4 w-4 text-primary" />
+                    AI Feedback
+                  </div>
+                  <p className="text-sm text-muted-foreground">{matchResult.feedback}</p>
+                </div>
+              </>
             )}
-            <div>{t('applications.applicationForm.expectedFeedback')}</div>
           </div>
           <DialogFooter className="sm:justify-center">
             <Button onClick={() => router.push(`/${locale}/applications`)}>
